@@ -6,7 +6,7 @@ slug: "markdown-writing-tools"
 aliases:
   - "/2022/06/22/index.zh-cn/"
 categories:
-  - "随笔"
+  - "工具与环境"
 tags:
   - "R Markdown"
 description: "用 Markdown 写作后，导出为网页、Word、PDF 的几种方法和工具。"
