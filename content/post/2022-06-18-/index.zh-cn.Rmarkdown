@@ -6,7 +6,7 @@ slug: "blog-features-demo"
 aliases:
   - "/2022/06/18/index.zh-cn/"
 categories:
-  - "随笔"
+  - "工具与环境"
 tags:
   - "R Markdown"
 description: "建站时测试博客能呈现哪些 R Markdown 内容。"

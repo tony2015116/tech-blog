@@ -6,7 +6,7 @@ slug: "embed-html-in-blog"
 aliases:
   - "/2022/08/19/index.zh-cn/"
 categories:
-  - "随笔"
+  - "工具与环境"
 tags:
   - "R Markdown"
 description: "在博客文章中用 iframe 嵌入 HTML 页面和幻灯片。"

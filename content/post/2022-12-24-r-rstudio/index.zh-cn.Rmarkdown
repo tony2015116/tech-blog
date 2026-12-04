@@ -6,7 +6,7 @@ slug: "r-rstudio-setup"
 aliases:
   - "/2022/12/24/index.zh-cn/"
 categories:
-  - "随笔"
+  - "工具与环境"
 tags:
   - "R 包推荐"
 description: "升级 R 和 RStudio 的过程，以及我最常用的 R 包清单。"

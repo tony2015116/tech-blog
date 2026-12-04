@@ -39,7 +39,7 @@ blogdown::hugo_version()
 
 1. 在 RStudio 选择 **Addins → New Post**，填写标题和简短的英文 Slug。普通文章选 **Markdown**。需要运行 R 代码时选 **R Markdown (.Rmarkdown)**。
 2. 文章位于 `content/post/日期-短名/`。配图可以放在文章文件夹里，用 `![说明](图片.png)` 引用同目录图片。
-3. 在文章头部填写一句话的 `description`，它会显示在搜索结果和分享卡片里。分类从「育种与测定站」「R 数据处理」「数据可视化」「统计与表格」「SQL」「随笔」中选一个。属于系列的文章再加一行 `series: [sql]` 或 `series: [ggplot2-histogram]`，文末会自动列出同系列的文章。开关类字段写 `true` 或 `false`，不要写 `yes` 或 `no`。
+3. 在文章头部填写一句话的 `description`，它会显示在搜索结果和分享卡片里。分类从「育种与测定站」「R 数据处理」「数据可视化」「统计与表格」「SQL」「工具与环境」中选一个。生活类文章写到[生活笔记](https://life.mguo.dpdns.org/)（仓库 `tony2015116/life-blog`）。属于系列的文章再加一行 `series: [sql]` 或 `series: [ggplot2-histogram]`，文末会自动列出同系列的文章。开关类字段写 `true` 或 `false`，不要写 `yes` 或 `no`。
 4. 新文章默认是草稿。本地确认后，将文章头部的 `draft: true` 改为 `draft: false`。
 5. R Markdown 文章在本地安装所需的 R 包，然后点击 **Knit**。修改正文或草稿状态后再 Knit 一次。也可以在 Console 指定单篇文件渲染，将下面的示例路径换成实际路径。
 
